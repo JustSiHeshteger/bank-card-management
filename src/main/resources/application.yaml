@@ -1,0 +1,11 @@
+spring:
+  application:
+    name: bank-card-managment
+  liquibase:
+    change-log: classpath:/db/changelog/root-changelog.xml
+
+application:
+  masking:
+    enable: true
+    maskSymbol: '*'
+    visibleCardTailLength: 4
